@@ -1,3 +1,9 @@
+2026-12-01  Ulrich Müller  <ulm@gentoo.org>
+
+	* tramp-message.el (tramp-debug-font-lock-keywords):
+	Replace obsolete font-lock-*-face variables with quoted symbols.
+	(bug#82034).
+
 2026-12-01  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp.el (tramp-get-process-attributes): Set wide COLUMNS.
