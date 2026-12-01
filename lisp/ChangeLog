@@ -1,3 +1,10 @@
+2026-12-01  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp.el (tramp-get-process-attributes): Set wide COLUMNS.
+
+	* tramp-integration.el (tramp-busybox-process-attributes-ps-args):
+	Adapt value.
+
 2026-11-28  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-fuse.el (tramp-fuse-mounted-p, tramp-fuse-mount-points)
