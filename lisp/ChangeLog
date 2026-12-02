@@ -1,3 +1,10 @@
+2026-12-02  Naoya Yamashita  <conao3@gmail.com>
+
+	* tramp.el (tramp-wait-for-regexp): Run the wait loop
+	within `with-tramp-suspended-timers', outside `with-tramp-timeout'.
+	Otherwise, a timer run by `sit-for' could send a command on the
+	connection that still waits for output.  (Bug#82330)
+
 2026-12-01  Ulrich Müller  <ulm@gentoo.org>
 
 	* tramp-message.el (tramp-debug-font-lock-keywords):
