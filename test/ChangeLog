@@ -1,3 +1,8 @@
+2026-12-04  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp-tests.el (tramp-test17-dired-with-wildcards)
+	(tramp--test-check-files): Extend tests.
+
 2026-11-22  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-tests.el (tramp--test-instrument-test-case)
