@@ -1,3 +1,12 @@
+2026-12-04  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp-sh.el (tramp-ls-file-attributes)
+	(tramp-sh-handle-set-visited-file-modtime)
+	(tramp-sh-handle-verify-visited-file-modtime)
+	(tramp-sh-handle-file-selinux-context)
+	(tramp-sh-handle-insert-directory): Use "--" to separate switches
+	and file names.  (Bug#82339)
+
 2026-12-02  Naoya Yamashita  <conao3@gmail.com>
 
 	* tramp.el (tramp-wait-for-regexp): Run the wait loop
