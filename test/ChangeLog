@@ -1,3 +1,7 @@
+2026-12-07  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp-tests.el (tramp--test-box-p): Add "encapsule".
+
 2026-12-04  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-tests.el (tramp-test17-dired-with-wildcards)
