@@ -3,7 +3,7 @@
 	* tramp-sh.el (tramp-commands-for-script)
 	(tramp-barf-if-no-shell-prompt, tramp-send-command)
 	(tramp-send-commands-batch, tramp-send-command-and-check)
-	(tramp-barf-unless-okay, tramp-send-command-and-read): Declare `indent.
+	(tramp-barf-unless-okay, tramp-send-command-and-read): Declare `indent'.
 	Reformat all callees.
 	(tramp-open-connection-setup-interactive-shell):
 	Rearrange `tramp-send-commands-batch' calls.
