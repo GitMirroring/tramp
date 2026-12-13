@@ -7,6 +7,7 @@
 	Reformat all callees.
 	(tramp-open-connection-setup-interactive-shell):
 	Rearrange `tramp-send-commands-batch' calls.
+	(tramp-send-commands-batch): Add traces.
 
 2026-12-05  Naoya  Yamashita <conao3@gmail.com>
 
