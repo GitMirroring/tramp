@@ -1,3 +1,40 @@
+2026-12-13  Michael Albinus  <michael.albinus@gmx.de>
+
+	* README: Fix test name.
+
+	* tramp-tests.el (tramp-test36-send-commands-batch)
+	(tramp-test36-send-commands-batch-remote-echo)
+	(tramp-test36-send-commands-batch-large-output)
+	(tramp-test36-commands-for-script): Rename.  Adapt tests.
+	(tramp-test37-vc-registered)
+	(tramp-test38-make-auto-save-file-name)
+	(tramp-test39-find-backup-file-name)
+	(tramp-test40-make-lock-file-name)
+	(tramp-test40-detect-external-change)
+	(tramp-test41-make-nearby-temp-file)
+	(tramp-test42-special-characters, tramp-test43-utf8)
+	(tramp-test44-file-system-info)
+	(tramp-test45-file-user-group-ids, tramp-test46-home-directory)
+	(tramp-test47-asynchronous-requests)
+	(tramp-test47-force-remote-file-error)
+	(tramp-test48-file-notifications, tramp-test49-read-password)
+	(tramp-test49-read-otp-password, tramp-test49-read-security-key)
+	(tramp-test49-read-fingerprint, tramp-test50-session-timeout)
+	(tramp-test51-external-backend-function, tramp-test52-auto-load)
+	(tramp-test52-delay-load, tramp-test52-recursive-load)
+	(tramp-test52-remote-load-path)
+	(tramp-test53-without-remote-files, tramp-test54-unload): Rename.
+	(tramp--test-box-p, tramp--test-asynchronous-requests-timeout):
+	Adapt docstring.
+
+2026-12-05  Naoya  Yamashita <conao3@gmail.com>
+
+	* tramp-tests.el (tramp-test35-commands-for-script)
+	(tramp-test35-send-commands-batch)
+	(tramp-test35-send-commands-batch-large-output)
+	(tramp-test35-send-commands-batch-remote-echo): New tests.
+	(Bug#56342)
+
 2026-12-07  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-tests.el (tramp--test-box-p): Add "encapsule".
