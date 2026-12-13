@@ -1,3 +1,28 @@
+2026-12-13  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp-sh.el (tramp-commands-for-script)
+	(tramp-barf-if-no-shell-prompt, tramp-send-command)
+	(tramp-send-commands-batch, tramp-send-command-and-check)
+	(tramp-barf-unless-okay, tramp-send-command-and-read): Declare `indent.
+	Reformat all callees.
+	(tramp-open-connection-setup-interactive-shell):
+	Rearrange `tramp-send-commands-batch' calls.
+
+2026-12-05  Naoya  Yamashita <conao3@gmail.com>
+
+	* tramp-sh.el (tramp-bundle-read-file-names): Bundle script
+	definitions with the command via `tramp-send-commands-batch'.
+	(tramp--script-collector): New variable.
+	(tramp-expand-script): Notify `tramp--script-collector' when set.
+	(tramp--script-definition, tramp-commands-for-script): New functions.
+	(tramp-maybe-send-script): Share script definition formatting and
+	refresh the `scripts' property before updating it.
+	(tramp-open-connection-setup-interactive-shell): Batch initial shell
+	options, probes, and environment setup via `tramp-send-commands-batch'.
+	(tramp--batch-command, tramp--batch-results)
+	(tramp-send-commands-batch): New functions.
+	(Bug#56342)
+
 2026-12-07  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-container.el (tramp-encapsule-program): New defcustom.
