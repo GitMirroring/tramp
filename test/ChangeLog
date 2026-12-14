@@ -1,3 +1,12 @@
+2026-12-14  Naoya Yamashita  <conao3@gmail.com>
+
+	* tramp-tests.el (tramp-end-of-heredoc): Declare.
+	(tramp-test36-send-commands-batch-remote-echo): Also test a
+	here-document.
+	(tramp-test36-send-commands-batch-large-output): Test a large
+	here-document in a batch, and skip when remote echo is enabled.
+	(Bug#56342)
+
 2026-12-13  Naoya Yamashita  <conao3@gmail.com>
 
 	* tramp-tests.el (tramp-test36-send-commands-batch)
