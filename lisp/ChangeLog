@@ -1,8 +1,39 @@
+2026-12-14  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp-sh.el (tramp-do-file-attributes-with-stat)
+	(tramp-do-directory-files-and-attributes-with-perl)
+	(tramp-do-directory-files-and-attributes-with-stat)
+	(tramp-sh-handle-file-name-all-completions): Reformat.
+	(tramp-sh-handle-add-name-to-file): Fix error message.
+
+2026-12-14  Naoya  Yamashita  <conao3@gmail.com>
+
+	* tramp-sh.el (tramp--send-command-with-script)
+	(tramp--send-command-and-read-with-script)
+	(tramp--read-command-output): New internal helpers.  Under
+	NOERROR, `tramp--send-command-and-read-with-script' also
+	suppresses script sending errors.
+	(tramp-send-command-and-read): Use `tramp--read-command-output'.
+	(tramp-sh-handle-file-truename, tramp-do-file-attributes-with-ls)
+	(tramp-do-file-attributes-with-perl)
+	(tramp-do-file-attributes-with-stat)
+	(tramp-sh-handle-get-remote-uid, tramp-sh-handle-get-remote-gid)
+	(tramp-sh-handle-get-remote-groups)
+	(tramp-do-directory-files-and-attributes-with-perl)
+	(tramp-do-directory-files-and-attributes-with-stat)
+	(tramp-sh-handle-file-name-all-completions): Batch script
+	definition with the first invocation via
+	`tramp--send-command-with-script' and
+	`tramp--send-command-and-read-with-script'.
+	(tramp-find-inline-encoding): Batch script definitions and
+	encoding/decoding sanity checks after any remote test command.
+	(Bug#56342)
+
 2026-12-13  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-sh.el (tramp-send-commands-batch): Adapt traces.
 
-2026-12-13  Naoya  Yamashita <conao3@gmail.com>
+2026-12-13  Naoya  Yamashita  <conao3@gmail.com>
 
 	* tramp-sh.el (tramp-open-connection-setup-interactive-shell):
 	Unquote `:mesg', `:tabs', and `:iutf8' values in the batch command
