@@ -1,3 +1,8 @@
+2026-12-17  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp-sh.el (tramp-open-connection-setup-interactive-shell):
+	Make the batch commands more robust.
+
 2026-12-14  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-sh.el (tramp-do-file-attributes-with-stat)
