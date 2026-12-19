@@ -3,88 +3,6 @@
 	* tramp-sh.el (tramp-open-connection-setup-interactive-shell):
 	Make the batch commands more robust.
 
-2026-12-14  Michael Albinus  <michael.albinus@gmx.de>
-
-	* tramp-sh.el (tramp-do-file-attributes-with-stat)
-	(tramp-do-directory-files-and-attributes-with-perl)
-	(tramp-do-directory-files-and-attributes-with-stat)
-	(tramp-sh-handle-file-name-all-completions): Reformat.
-	(tramp-sh-handle-add-name-to-file): Fix error message.
-
-2026-12-14  Naoya  Yamashita  <conao3@gmail.com>
-
-	* tramp-sh.el (tramp--send-command-with-script)
-	(tramp--send-command-and-read-with-script)
-	(tramp--read-command-output): New internal helpers.  Under
-	NOERROR, `tramp--send-command-and-read-with-script' also
-	suppresses script sending errors.
-	(tramp-send-command-and-read): Use `tramp--read-command-output'.
-	(tramp-sh-handle-file-truename, tramp-do-file-attributes-with-ls)
-	(tramp-do-file-attributes-with-perl)
-	(tramp-do-file-attributes-with-stat)
-	(tramp-sh-handle-get-remote-uid, tramp-sh-handle-get-remote-gid)
-	(tramp-sh-handle-get-remote-groups)
-	(tramp-do-directory-files-and-attributes-with-perl)
-	(tramp-do-directory-files-and-attributes-with-stat)
-	(tramp-sh-handle-file-name-all-completions): Batch script
-	definition with the first invocation via
-	`tramp--send-command-with-script' and
-	`tramp--send-command-and-read-with-script'.
-	(tramp-find-inline-encoding): Batch script definitions and
-	encoding/decoding sanity checks after any remote test command.
-	(Bug#56342)
-
-2026-12-13  Michael Albinus  <michael.albinus@gmx.de>
-
-	* tramp-sh.el (tramp-send-commands-batch): Adapt traces.
-
-2026-12-13  Naoya  Yamashita  <conao3@gmail.com>
-
-	* tramp-sh.el (tramp-open-connection-setup-interactive-shell):
-	Unquote `:mesg', `:tabs', and `:iutf8' values in the batch command
-	plist, and pass "stty tab0" for `:tabs' on non-BSD systems.
-	(tramp-send-commands-batch): Do not `eval' batch command elements
-	when logging trace messages.
-	(tramp-sh-handle-make-process, tramp-find-inline-encoding)
-	(tramp-maybe-open-connection): Fix `nooutput' and `subshell' flag
-	names.
-	(Bug#56342)
-
-2026-12-13  Michael Albinus  <michael.albinus@gmx.de>
-
-	* tramp-sh.el (tramp-commands-for-script)
-	(tramp-barf-if-no-shell-prompt, tramp-send-command)
-	(tramp-send-commands-batch, tramp-send-command-and-check)
-	(tramp-barf-unless-okay, tramp-send-command-and-read): Declare `indent'.
-	Reformat all callees.
-	(tramp-open-connection-setup-interactive-shell):
-	Rearrange `tramp-send-commands-batch' calls.
-	(tramp-send-commands-batch): Add traces.
-
-2026-12-05  Naoya  Yamashita <conao3@gmail.com>
-
-	* tramp-sh.el (tramp-bundle-read-file-names): Bundle script
-	definitions with the command via `tramp-send-commands-batch'.
-	(tramp--script-collector): New variable.
-	(tramp-expand-script): Notify `tramp--script-collector' when set.
-	(tramp--script-definition, tramp-commands-for-script): New functions.
-	(tramp-maybe-send-script): Share script definition formatting and
-	refresh the `scripts' property before updating it.
-	(tramp-open-connection-setup-interactive-shell): Batch initial shell
-	options, probes, and environment setup via `tramp-send-commands-batch'.
-	(tramp--batch-command, tramp--batch-results)
-	(tramp-send-commands-batch): New functions.
-	(Bug#56342)
-
-2026-12-07  Michael Albinus  <michael.albinus@gmx.de>
-
-	* tramp-container.el (tramp-encapsule-program): New defcustom.
-	(tramp-encapsule-method): New defconst.
-	(tramp-skeleton-completion-function): Add default host to
-	`tramp-default-host-alist'.
-	(tramp-encapsule--completion-function)
-	(tramp-enable-encapsule-method): New defuns.
-
 2026-12-04  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-sh.el (tramp-ls-file-attributes)
@@ -93,19 +11,6 @@
 	(tramp-sh-handle-file-selinux-context)
 	(tramp-sh-handle-insert-directory): Use "--" to separate switches
 	and file names.  (Bug#82339)
-
-2026-12-02  Naoya Yamashita  <conao3@gmail.com>
-
-	* tramp.el (tramp-wait-for-regexp): Run the wait loop
-	within `with-tramp-suspended-timers', outside `with-tramp-timeout'.
-	Otherwise, a timer run by `sit-for' could send a command on the
-	connection that still waits for output.  (Bug#82330)
-
-2026-12-01  Ulrich Müller  <ulm@gentoo.org>
-
-	* tramp-message.el (tramp-debug-font-lock-keywords):
-	Replace obsolete font-lock-*-face variables with quoted symbols.
-	(bug#82034).
 
 2026-12-01  Michael Albinus  <michael.albinus@gmx.de>
 
